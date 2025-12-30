@@ -1,0 +1,9 @@
+# Frontend Environment Variables
+# Copy this file to .env in the root directory
+
+# Backend API URL
+VITE_API_URL=http://localhost:5000/api
+
+# Google OAuth Client ID (same as backend)
+VITE_GOOGLE_CLIENT_ID=your-google-client-id.apps.googleusercontent.com
+
